@@ -1,0 +1,262 @@
+{
+    "157": {
+        "nome": "Filipa Ribeiro",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-02-19",
+                "relatorio": "relatorio001_id157.pdf"
+            },
+            {
+                "id_pedido": "002",
+                "tipo_exame": "TAC",
+                "data_requisicao": "2020-04-11",
+                "relatorio": "relatorio002_id157.pdf"
+            }
+        ]
+    },
+    "232": {
+        "nome": "Marta Ferreira",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "TAC",
+                "data_requisicao": "2024-04-11",
+                "relatorio": "relatorio001_id232.pdf"
+            }
+        ]
+    },
+    "22": {
+        "nome": "Bruno Machado",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-12",
+                "relatorio": "relatorio001_id22.pdf"
+            },
+            {
+                "id_pedido": "002",
+                "tipo_exame": "RX",
+                "data_requisicao": "2020-08-07",
+                "relatorio": "relatorio002_id22.pdf"
+            },
+            {
+                "id_pedido": "003",
+                "tipo_exame": "TAC",
+                "data_requisicao": "2024-04-14",
+                "relatorio": "relatorio003_id22.pdf"
+            },
+            {
+                "id_pedido": "004",
+                "tipo_exame": "TAC",
+                "data_requisicao": "2024-04-14",
+                "relatorio": "relatorio004_id22.pdf"
+            },
+            {
+                "id_pedido": "005",
+                "tipo_exame": "TAC",
+                "data_requisicao": "2024-04-14",
+                "relatorio": "relatorio005_id22.pdf"
+            }
+        ]
+    },
+    "12345": {
+        "nome": "Bruna Matos",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-12-30",
+                "relatorio": "relatorio001_id12345.pdf"
+            }
+        ]
+    },
+    "333": {
+        "nome": "Marta Vieira",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "",
+                "data_requisicao": "2020-03-11",
+                "relatorio": "relatorio001_id333.pdf"
+            },
+            {
+                "id_pedido": "002",
+                "tipo_exame": "RX",
+                "data_requisicao": "2020-03-11",
+                "relatorio": "relatorio002_id333.pdf"
+            }
+        ]
+    },
+    "999": {
+        "nome": "Diogo Machado",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "TAC",
+                "data_requisicao": "2024-04-14",
+                "relatorio": "relatorio001_id999.pdf"
+            }
+        ]
+    },
+    "33": {
+        "nome": "R\u00faben Ganan\u00e7a",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "TAC",
+                "data_requisicao": "2024-04-14",
+                "relatorio": "relatorio001_id33.pdf"
+            }
+        ]
+    },
+    "111": {
+        "nome": "Bruno Machado",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-12",
+                "relatorio": "relatorio001_id111.pdf"
+            }
+        ]
+    },
+    "555": {
+        "nome": "Jony",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "",
+                "data_requisicao": "2024-04-14",
+                "relatorio": "relatorio001_id555.pdf"
+            },
+            {
+                "id_pedido": "002",
+                "tipo_exame": "",
+                "data_requisicao": "2024-04-14",
+                "relatorio": "relatorio002_id555.pdf"
+            },
+            {
+                "id_pedido": "003",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-18",
+                "relatorio": "relatorio003_id555.pdf"
+            }
+        ]
+    },
+    "41": {
+        "nome": "Maria",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "",
+                "data_requisicao": "2020-05-15",
+                "relatorio": "relatorio001_id41.pdf"
+            },
+            {
+                "id_pedido": "002",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-14",
+                "relatorio": "relatorio002_id41.pdf"
+            },
+            {
+                "id_pedido": "003",
+                "tipo_exame": "TAC",
+                "data_requisicao": "2020-05-15",
+                "relatorio": "relatorio003_id41.pdf"
+            },
+            {
+                "id_pedido": "004",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-14",
+                "relatorio": "relatorio004_id41.pdf"
+            }
+        ]
+    },
+    "200": {
+        "nome": "Maria In\u00eas",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-06-18",
+                "relatorio": "relatorio001_id200.pdf"
+            }
+        ]
+    },
+    "222": {
+        "nome": "Constan\u00ef\u00bf\u00bda ",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-16",
+                "relatorio": "relatorio001_id222.pdf"
+            },
+            {
+                "id_pedido": "002",
+                "tipo_exame": "Eco",
+                "data_requisicao": "2024-04-20",
+                "relatorio": "relatorio002_id222.pdf"
+            }
+        ]
+    },
+    "567": {
+        "nome": "Beatriz Maria",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-16",
+                "relatorio": "relatorio001_id567.pdf"
+            }
+        ]
+    },
+    "321": {
+        "nome": "Bernardo",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-16",
+                "relatorio": "relatorio001_id321.pdf"
+            },
+            {
+                "id_pedido": "002",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-19",
+                "relatorio": "relatorio002_id321.pdf"
+            }
+        ]
+    },
+    "888": {
+        "nome": "Ana Rita",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "TC",
+                "data_requisicao": "2024-04-18",
+                "relatorio": "relatorio001_id888.pdf"
+            },
+            {
+                "id_pedido": "002",
+                "tipo_exame": "TC",
+                "data_requisicao": "2024-04-30",
+                "relatorio": "relatorio002_id888.pdf"
+            }
+        ]
+    },
+    "1000": {
+        "nome": "Bruno Machado",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-20",
+                "relatorio": "relatorio001_id1000.pdf"
+            }
+        ]
+    }
+}

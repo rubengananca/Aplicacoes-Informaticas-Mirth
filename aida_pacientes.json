@@ -1,0 +1,229 @@
+{
+    "999": {
+        "nome": "Diogo Machado",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "TAC",
+                "data_requisicao": "2024-04-14",
+                "estado": "Realizado",
+                "relatorio": "exame_999.hl7"
+            }
+        ]
+    },
+    "777": {
+        "nome": "Ant\u00f3nio Zambujo",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-14",
+                "estado": "Cancelado",
+                "relatorio": "N\u00e3o realizado"
+            }
+        ]
+    },
+    "33": {
+        "nome": "R\u00faben Ganan\u00e7a",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "TAC",
+                "data_requisicao": "2024-04-14",
+                "estado": "Realizado",
+                "relatorio": "exame_33.hl7"
+            }
+        ]
+    },
+    "50": {
+        "nome": "Beatriz Rodrigues",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-12",
+                "estado": "Cancelado",
+                "relatorio": "N\u00e3o realizado"
+            }
+        ]
+    },
+    "111": {
+        "nome": "Bruno Machado",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-12",
+                "estado": "Realizado",
+                "relatorio": "exame_111.hl7"
+            }
+        ]
+    },
+    "40": {
+        "nome": "Ant\u00f3nio",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-12",
+                "estado": "Pendente",
+                "relatorio": ""
+            }
+        ]
+    },
+    "41": {
+        "nome": "Maria",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "TAC",
+                "data_requisicao": "2020-05-15",
+                "estado": "Realizado",
+                "relatorio": "exame_41_001.hl7"
+            },
+            {
+                "id_pedido": "002",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-14",
+                "estado": "Pendente",
+                "relatorio": ""
+            }
+        ]
+    },
+    "555": {
+        "nome": "Jony",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-14",
+                "estado": "Realizado",
+                "relatorio": ""
+            }
+        ]
+    },
+    "433": {
+        "nome": "B\u00e1rbara",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "TAC",
+                "data_requisicao": "2024-04-14",
+                "estado": "Cancelado",
+                "relatorio": "N\u00e3o realizado"
+            }
+        ]
+    },
+    "7": {
+        "nome": "In\u00eas Faria",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-15",
+                "estado": "Realizado",
+                "relatorio": "exame_7_001.hl7"
+            },
+            {
+                "id_pedido": "002",
+                "tipo_exame": "TAC",
+                "data_requisicao": "2024-04-15",
+                "estado": "Realizado",
+                "relatorio": "exame_7_002.hl7"
+            }
+        ]
+    },
+    "200": {
+        "nome": "Maria In\u00eas",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-06-18",
+                "estado": "Realizado",
+                "relatorio": "exame_200_001.hl7"
+            }
+        ]
+    },
+    "456": {
+        "nome": "Rog\u00e9rio",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-03-15",
+                "estado": "Pendente",
+                "relatorio": ""
+            },
+            {
+                "id_pedido": "002",
+                "tipo_exame": "TAC",
+                "data_requisicao": "2020-04-17",
+                "estado": "Pendente",
+                "relatorio": ""
+            }
+        ]
+    },
+    "222": {
+        "nome": "Constan\u00e7a ",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-16",
+                "estado": "Realizado",
+                "relatorio": "exame_222_001.hl7"
+            }
+        ]
+    },
+    "321": {
+        "nome": "Bernardo",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-16",
+                "estado": "Realizado",
+                "relatorio": "exame_321_001.hl7"
+            },
+            {
+                "id_pedido": "002",
+                "tipo_exame": "TC",
+                "data_requisicao": "2024-05-01",
+                "estado": "Realizado",
+                "relatorio": ""
+            }
+        ]
+    },
+    "888": {
+        "nome": "Ana Rita",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-16",
+                "estado": "Cancelado",
+                "relatorio": "N\u00e3o realizado"
+            }
+        ]
+    },
+    "1000": {
+        "nome": "Bruno Machado",
+        "pedidos": [
+            {
+                "id_pedido": "001",
+                "tipo_exame": "TC",
+                "data_requisicao": "2024-04-20",
+                "estado": "Realizado",
+                "relatorio": ""
+            },
+            {
+                "id_pedido": "002",
+                "tipo_exame": "RX",
+                "data_requisicao": "2024-04-20",
+                "estado": "Cancelado",
+                "relatorio": "exame_1000_002.hl7"
+            }
+        ]
+    }
+}
